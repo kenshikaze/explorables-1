@@ -1,0 +1,44 @@
+body {
+    margin: 24px;
+    background:
+        radial-gradient(
+            ellipse at 50% -20%, #555 0%, #252525 28%,transparent 65%
+        ),
+        linear-gradient(
+            135deg,#080808, #171717,#050505
+        ); 
+    color: whitesmoke;
+    font-family: sans-serif;
+    display: flex;
+}
+
+#chessboard {
+   width: 480px;
+   height: 480px;
+   display: flex;
+   flex-wrap: wrap;
+}
+
+.square svg{
+    height: 40px;
+    width: 40px;
+    margin: 5px;
+}
+
+.square {
+    width: 12.5%;
+    height: 12.5%;
+    box-sizing: border-box;
+}
+
+.green {
+    background-color: green;
+}
+
+.aqua {
+    background-color: aqua
+}
+
+.white {
+    fill: rgb(255, 255, 255);
+}
