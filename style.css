@@ -1,9 +1,7 @@
 body {
     margin: 24px;
+    min-height: 100vh;
     background:
-        radial-gradient(
-            ellipse at 50% -20%, #555 0%, #252525 28%,transparent 65%
-        ),
         linear-gradient(
             135deg,#080808, #171717,#050505
         ); 
@@ -11,6 +9,17 @@ body {
     font-family: sans-serif;
     display: flex;
 }
+
+.hero {
+    min-height: 100vh;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+}
+
+
 
 #chessboard {
    width: 480px;
@@ -23,12 +32,16 @@ body {
     height: 40px;
     width: 40px;
     margin: 5px;
+
 }
 
 .square {
     width: 12.5%;
     height: 12.5%;
     box-sizing: border-box;
+    display: flex;
+    align-content: center;
+    justify-content: center;
 }
 
 .green {
@@ -37,8 +50,4 @@ body {
 
 .aqua {
     background-color: aqua
-}
-
-.white {
-    fill: rgb(255, 255, 255);
 }

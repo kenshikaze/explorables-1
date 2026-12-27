@@ -2,14 +2,14 @@ const board = document.getElementById("chessboard")
 const width = 8
 
 const startPieces = [
-  rook, knight, bishop, queen, king, bishop, knight, rook,
-  pawn, pawn, pawn, pawn, pawn, pawn, pawn, pawn,
+  brook, bknight, bbishop, bqueen, bking, bbishop, bknight, brook,
+  bpawn, bpawn, bpawn, bpawn, bpawn, bpawn, bpawn, bpawn,
   '', ' ', ' ', ' ', ' ', ' ', ' ', ' ',
   '', ' ', ' ', ' ', ' ', ' ', ' ', ' ',
   '', ' ', ' ', ' ', ' ', ' ', ' ', ' ',  
     '', ' ', ' ', ' ', ' ', ' ', ' ', ' ',
-    pawn, pawn, pawn, pawn, pawn, pawn, pawn, pawn,
-    rook, knight, bishop, queen, king, bishop, knight, rook
+    wpawn, wpawn, wpawn, wpawn, wpawn, wpawn, wpawn, wpawn,
+    wrook, wknight, wbishop, wqueen, wking, wbishop, wknight, wrook
 ] 
 
 function createBoard() {
